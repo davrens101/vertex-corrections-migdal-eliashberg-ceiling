@@ -1,12 +1,14 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/vertex-corrections-migdal-eliashberg-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24415577>
 
 # Vertex corrections and the Migdal-Eliashberg ceiling: a geometric dichotomy between nested and curved Fermi surfaces
-Research record: [Vertex corrections and the Migdal-Eliashberg ceiling: a geometric dichotomy between nested and curved Fermi surfaces](https://supermatics.io/research/vertex-corrections-migdal-eliashberg-ceiling).
+Research record: [Vertex corrections and the Migdal-Eliashberg ceiling: a geometric dichotomy between nested and curved Fermi surfaces](https://doi.org/10.5281/zenodo.24415577).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)  
 Version 3.0.0 (readable manuscript revision)
 
@@ -26,7 +28,7 @@ Paper DOI: <https://doi.org/10.5281/zenodo.24415577>
 Supplementary records DOI: <https://doi.org/10.5281/zenodo.24415572>  
 Previous version: paper <https://doi.org/10.5281/zenodo.24410274>, records <https://doi.org/10.5281/zenodo.24410273>  
 First version: <https://doi.org/10.5281/zenodo.24407163>  
-Source: <https://github.com/SuperMatics-Inc/vertex-corrections-migdal-eliashberg-ceiling>
+Source: <https://github.com/davrens101/vertex-corrections-migdal-eliashberg-ceiling>
 
 This repository accompanies the preprint *Vertex corrections and the Migdal-Eliashberg ceiling: a geometric dichotomy between nested and curved Fermi surfaces*. The manuscript and bibliography are in `paper/`; [`CLAIMS.md`](CLAIMS.md) maps statements to records, and [`BUILD.md`](BUILD.md) gives build instructions and file hashes. Records R0 to R7 are under `records/`. `MANIFEST.sha256` and `ADMITTED.sha256` pin the same tree files, excluding the two inventories themselves.
 
