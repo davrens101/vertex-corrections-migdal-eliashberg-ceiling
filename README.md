@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24415577>
-
 # Vertex corrections and the Migdal-Eliashberg ceiling: a geometric dichotomy between nested and curved Fermi surfaces
+
+Compare the finite checks for nested and curved Fermi-surface cases in a model of vertex corrections.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+[Replay and dependencies](#replay)
+
 Research record: [Vertex corrections and the Migdal-Eliashberg ceiling: a geometric dichotomy between nested and curved Fermi surfaces](https://doi.org/10.5281/zenodo.24415577).
 
 Davis Rens  
@@ -153,3 +154,7 @@ AI agents generated the proofs, code and manuscript drafts under D. Rens' direct
 ## Rights
 
 The manuscript text and bibliography in `paper/` are distributed under CC-BY-4.0 through the paper record. The replay code, records and other software materials in this repository are distributed under Apache-2.0. The paper's license does not change the software license.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
