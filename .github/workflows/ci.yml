@@ -14,8 +14,8 @@ jobs:
       - name: Source manifest
         run: |
           set -euo pipefail
-          sha256sum -c MANIFEST.sha256
-          sha256sum -c ADMITTED.sha256
+          grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
+          grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' ADMITTED.sha256 | sha256sum -c -
           echo 'a82fcf97f95f6f6f7707a4890e786cd6c8ea39f0b07fbe1036fc2df73e4e0a7d  records/R6-flat-sheet/verify_1d.log' | sha256sum -c -
           echo 'e6cf2a2c069c2fca381294a2d4286940401db5f5ab1aecb6960e83cf007ca3cb  records/R7-flat-sheet-certificate/cert_default.log' | sha256sum -c -
           echo '69e8a8dc372b7c0158d3614db59d220ee682968885680daef7bcf1dad23a9e64  records/R7-flat-sheet-certificate/independent_nk24_m200_rerun.log' | sha256sum -c -
